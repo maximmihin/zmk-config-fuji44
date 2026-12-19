@@ -30,10 +30,12 @@
 #define U_LNG &kp LG(SPACE)
 
 // Свой слой NAV: стандартный Miryoku NAV + отдельная клавиша RU/EN на месте T
-// (верхний ряд, 5-я клавиша левой руки). Удерживай SPACE (тумблер) и нажми T.
+// (верхний ряд, 5-я клавиша левой руки) + Alt+Tab на G (переключение окон)
+// и Ctrl+Tab на B (переключение вкладок; на Mac после свапа — ⌘Tab).
+// Удерживай SPACE (тумблер) и нажми G/B; обратное направление — с Shift (F/J).
 // NB: это переопределяет альтернативы MIRYOKU_NAV_INVERTEDT/VI/FLIP.
 #define MIRYOKU_LAYER_NAV \
 U_BOOT,            &u_to_U_TAP,   &u_to_U_EXTRA, &u_to_U_BASE, U_LNG,  U_RDO, U_PST, U_CPY, U_CUT, U_UND, \
-&kp LGUI,          &kp LALT,      &kp LCTRL,     &kp LSHFT,    U_NA,   &u_caps_word, &kp LEFT, &kp DOWN, &kp UP, &kp RIGHT, \
-U_NA,              &kp RALT,      &u_to_U_NUM,   &u_to_U_NAV,  U_NA,   &kp INS, &kp HOME, &kp PG_DN, &kp PG_UP, &kp END, \
+&kp LGUI,          &kp LALT,      &kp LCTRL,     &kp LSHFT,    &kp LA(TAB),  &u_caps_word, &kp LEFT, &kp DOWN, &kp UP, &kp RIGHT, \
+U_NA,              &kp RALT,      &u_to_U_NUM,   &u_to_U_NAV,  &kp LC(TAB),  &kp INS, &kp HOME, &kp PG_DN, &kp PG_UP, &kp END, \
 U_NP,              U_NP,          U_NA,          U_NA,         U_NA,   &kp RET, &kp BSPC, &kp DEL,  U_NP, U_NP
