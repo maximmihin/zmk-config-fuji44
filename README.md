@@ -16,6 +16,7 @@ Fuji44** с раскладкой [Miryoku](https://github.com/manna-harbour/miry
 | Файл | Назначение |
 |---|---|
 | `config/fuji44.keymap` | кейкапа-обёртка: подключает Miryoku |
+| `cheatsheet.html` | **шпаргалка по всем слоям** (открой в браузере) |
 | `miryoku/` | реализация Miryoku ZMK (взята из [manna-harbour/miryoku_zmk](https://github.com/manna-harbour/miryoku_zmk), не менялась) |
 | `miryoku/custom_config.h` | **ваши настройки** (QWERTY, Ctrl-буфер обмена, клавиша RU/EN) |
 | `miryoku/mapping/44/fuji44.h` | **mapping физической раскладки Fuji** (наш файл) |
