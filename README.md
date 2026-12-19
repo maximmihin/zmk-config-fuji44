@@ -16,9 +16,9 @@ Fuji44** с раскладкой [Miryoku](https://github.com/manna-harbour/miry
 | Файл | Назначение |
 |---|---|
 | `config/fuji44.keymap` | кейкапа-обёртка: подключает Miryoku |
-| `config/miryoku/` | реализация Miryoku ZMK (взята из [manna-harbour/miryoku_zmk](https://github.com/manna-harbour/miryoku_zmk), не менялась) |
-| `config/miryoku/custom_config.h` | **ваши настройки** (QWERTY, Ctrl-буфер обмена, клавиша RU/EN) |
-| `config/miryoku/mapping/44/fuji44.h` | **mapping физической раскладки Fuji** (наш файл) |
+| `miryoku/` | реализация Miryoku ZMK (взята из [manna-harbour/miryoku_zmk](https://github.com/manna-harbour/miryoku_zmk), не менялась) |
+| `miryoku/custom_config.h` | **ваши настройки** (QWERTY, Ctrl-буфер обмена, клавиша RU/EN) |
+| `miryoku/mapping/44/fuji44.h` | **mapping физической раскладки Fuji** (наш файл) |
 | `config/boards/shields/fuji44/` | определение платы Fuji (от OUMAE, не менялось) |
 | `build.yaml`, `config/west.yml`, `.github/workflows/build.yml` | сборка: nice!nano v2, ZMK v0.2, обе половинки + settings_reset |
 
@@ -107,7 +107,7 @@ QWERTY-позиций), переключение — внутренним тум
 ## Сборка прошивки
 
 1. Создайте **форк** этого репозитория на GitHub (кнопка Fork).
-2. Любое изменение файлов (например `config/miryoku/custom_config.h`) и
+2. Любое изменение файлов (например `miryoku/custom_config.h`) и
    `git push` в свой форк — GitHub Actions соберёт прошивку автоматически
    (вкладка **Actions**, сборка занимает несколько минут).
 3. В списке запусков откройте последний, внизу в **Artifacts** скачайте
@@ -142,7 +142,7 @@ QWERTY-позиций), переключение — внутренним тум
 
 ## Частые настройки
 
-Всё меняется в `config/miryoku/custom_config.h` (+ push в свой форк):
+Всё меняется в `miryoku/custom_config.h` (+ push в свой форк):
 
 - другое сочетание переключения языка — правьте `#define U_LNG ...`;
 - другая альфа-раскладка (Colemak и т.п.) — `MIRYOKU_ALPHAS_*`;
