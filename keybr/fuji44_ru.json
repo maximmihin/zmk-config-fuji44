@@ -1,0 +1,13 @@
+{
+  "Space": " ",
+  "KeyQ": "йЙ", "KeyW": "цЦ", "KeyE": "уУ", "KeyR": "кК", "KeyT": "еЕ",
+  "KeyY": "нН", "KeyU": "гГ", "KeyI": "шШ", "KeyO": "щЩ", "KeyP": "зЗ",
+  "KeyA": "фФ", "KeyS": "ыЫ", "KeyD": "вВ", "KeyF": "аА", "KeyG": "пП",
+  "KeyH": "рР", "KeyJ": "оО", "KeyK": "лЛ", "KeyL": "дД", "Quote": "эЭ",
+  "KeyZ": "яЯ", "KeyX": "чЧ", "KeyC": "сС", "KeyV": "мМ", "KeyB": "иИ",
+  "KeyN": "тТ", "KeyM": "ьЬ", "Comma": "бБ", "Period": "юЮ", "Slash": ".,",
+  "ThumbClusterLeft1": "хХ",
+  "ThumbClusterLeft2": " ",
+  "ThumbClusterRight1": "жЖ",
+  "ThumbClusterRight2": "ёЁ"
+}

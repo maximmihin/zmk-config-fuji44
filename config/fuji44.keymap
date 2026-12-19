@@ -3,8 +3,30 @@
 //
 // OUMAE Fuji44 (подходит обеим версиям: 38 клавиш 3x5+4 и 44 клавиши 3x6+4)
 // с раскладкой Miryoku. Опции и слои описаны в README.md репозитория;
-// настройки — в config/miryoku/custom_config.h.
+// настройки — в miryoku/custom_config.h.
 
 #include "../miryoku/custom_config.h"
 #include "../miryoku/mapping/44/fuji44.h"
 #include "../miryoku/miryoku.dtsi"
+
+// Поведение внешних тумблеров: тап — одна клавиша, удержание (~200 мс) —
+// другая (hold-tap, как и остальные тумблеры Miryoku). Используется для
+// «не влезающих» в 3x5 букв русского алфавита, см. custom_config.h.
+/ {
+  behaviors {
+    u_cyr_l: u_cyr_l {
+      compatible = "zmk,behavior-hold-tap";
+      #binding-cells = <2>;
+      tapping-term-ms = <200>;
+      flavor = "tap-preferred";
+      bindings = <&kp>, <&kp>;
+    };
+    u_cyr_r: u_cyr_r {
+      compatible = "zmk,behavior-hold-tap";
+      #binding-cells = <2>;
+      tapping-term-ms = <200>;
+      flavor = "tap-preferred";
+      bindings = <&kp>, <&kp>;
+    };
+  };
+};
